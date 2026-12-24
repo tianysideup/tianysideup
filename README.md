@@ -97,5 +97,5 @@ I'm a 4th-year BSIT student currently interning as a **Full Stack Developer**. I
 ---
 
 <p align="center">
-  <sub>Built with care in Manila · <a href="https://christianroldan.dev">christianroldan.dev</a></sub>
+  <sub>Built with care in Olongapo City · <a href="https://christianroldan.dev">christianroldan.dev</a></sub>
 </p>
