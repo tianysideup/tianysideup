@@ -1,14 +1,14 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="Christian Roldan — 4th-year BSIT student & Full Stack Developer Intern" src="./assets/banner-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark-v2.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light-v2.svg" />
+    <img alt="Christian Roldan — 4th-year BSIT student & Full Stack Developer Intern" src="./assets/banner-light-v2.svg" width="100%" />
   </picture>
 </p>
 
 <p align="center">
   <a href="https://christianroldan.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-christianroldan.dev-0066cc?style=flat-square" /></a>
-  <a href="https://www.linkedin.com/in/christian-roldan-512902395"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Christian_Roldan-1d1d1f?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/tianysideup"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Christian_Roldan-1d1d1f?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:roldancchristian@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-roldancchristian%40gmail.com-1d1d1f?style=flat-square&logo=gmail&logoColor=white" /></a>
   <a href="https://www.facebook.com/christianroldan0110"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-christianroldan0110-1d1d1f?style=flat-square&logo=facebook&logoColor=white" /></a>
 </p>
